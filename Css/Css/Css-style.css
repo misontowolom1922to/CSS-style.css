@@ -1,0 +1,33 @@
+/* styles.css - custom tambahan */
+:root {
+  --card-bg: #ffffff;
+  --muted: #64748b;
+}
+
+html, body { height: 100%; }
+
+/* result preview card */
+.result-card {
+  background: var(--card-bg);
+  border: 1px solid #e6eef3;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  box-shadow: 0 4px 10px rgba(15,23,42,0.03);
+}
+
+.result-title {
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.25rem;
+}
+
+.result-body {
+  color: var(--muted);
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* small responsive tweaks */
+@media (max-width: 640px) {
+  .max-w-3xl { padding-left: 1rem; padding-right: 1rem; }
+}
